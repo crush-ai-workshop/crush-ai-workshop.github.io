@@ -400,4 +400,5 @@ body :is(header,main,footer) a:is([href^="https://"],[href^="http://"]):is(:hove
 }
 .host-link .icon { color: currentColor; }
 
-#primary-nav .nav-actions .button.primary { color: #fff; }
+#primary-nav .nav-actions .button.primary,
+#submission-portal .button.primary { color: #fff; }
