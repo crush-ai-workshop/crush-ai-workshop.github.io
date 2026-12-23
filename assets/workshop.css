@@ -369,12 +369,13 @@
 .publication-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-top:1rem; }
 .publication-options article {
   --accent:#6042a3; --wash:#f6f3fc;
-  display:flex; flex-direction:column; gap:.6rem; padding:1rem 1.15rem;
+  display:flex; flex-direction:column; gap:0; padding:1rem 1.15rem;
   border:1px solid #ded9e9; border-top:3px solid var(--accent); border-radius:.7rem;
   background:linear-gradient(var(--wash),white 7rem); color:var(--body); font-size:.9375rem; line-height:1.48;
 }
 .publication-options h3 { font-size:1.0625rem; line-height:1.3; letter-spacing:-.015em; color:var(--accent); }
 .publication-options h3,.publication-options p { margin:0; }
+.publication-options h3 { margin-bottom:.6rem; }
 .publication-options .opt-out { margin-top:auto; }
 .publication-options .opt-out { border-left:3px solid var(--accent); padding:.6rem .75rem; background:var(--wash); color:#452f75; }
 .opt-out a { color:inherit; }
