@@ -376,6 +376,7 @@
 .publication-options h3 { font-size:1.0625rem; line-height:1.3; letter-spacing:-.015em; color:var(--accent); }
 .publication-options h3,.publication-options p { margin:0; }
 .publication-options h3 { margin-bottom:.6rem; }
+.publication-options #acm-notes { margin-top:1.48em; }
 .publication-options .opt-out { margin-top:auto; }
 .publication-options .opt-out { border-left:3px solid var(--accent); padding:.6rem .75rem; background:var(--wash); color:#452f75; }
 .opt-out a { color:inherit; }
